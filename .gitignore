@@ -1,0 +1,6 @@
+.pt
+.pth
+.safetensors
+
+# Environment files
+.env
